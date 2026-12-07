@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/PYTHON-3.15-ff69b4?style=for-the-badge&logo=python&logoColor=white)
 ![UIDE](https://img.shields.io/badge/UIDE-L%C3%93GICA_DE_PROGRAMACI%C3%93N-c39bd3?style=for-the-badge)
-![Status](https://img.shields.io/badge/ESTADO-EN_DESARROLLO-f8a5c2?style=for-the-badge)
+![Status](https://img.shields.io/badge/ESTADO-AVANCE_50%25_(PASO_2)-f8a5c2?style=for-the-badge)
 
 <br>
 
@@ -59,9 +59,11 @@ Este proyecto utiliza exclusivamente librerías estándar de Python, por lo que 
 generador-contrasenas-seguras/
 ├── README.md                                  # Documentación técnica del proyecto
 ├── codigo/
-│   └── generador.py                           # Código fuente principal (menú, validaciones y lógica)
+│   └── generador.py                           # Código fuente principal (avance al 50% - Paso 2)
 └── diagramas/
+    ├── flujo_generar_contrasena.pdf           # Diagrama de flujo en PDF: Generación
     ├── flujo_generar_contrasena.png           # Diagrama de flujo algorítmico: Generación
+    ├── flujo_evaluar_fortaleza.pdf            # Diagrama de flujo en PDF: Evaluación
     ├── flujo_evaluar_fortaleza.png            # Diagrama de flujo algorítmico: Evaluación
     ├── Generador seguro de contraseñas-Diagrama de arquitectura .drawio (1).png
     └── Generador seguro de contraseñas-Diagramas funcionales (casos de uso u otros) .drawio (1).png

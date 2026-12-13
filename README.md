@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=FF69B4&center=true&vCenter=true&width=780&lines=%E2%98%BD+GENERADOR+SEGURO+DE+CONTRASE%C3%91AS+%E2%98%BE;Aplicaci%C3%B3n+de+Escritorio+y+Evaluador+de+Entrop%C3%ADa](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=FF69B4&center=true&vCenter=true&width=780&lines=%E2%98%BD+GENERADOR+SEGURO+DE+CONTRASE%C3%91AS+%E2%98%BE;Aplicaci%C3%B3n+de+Escritorio+y+Evaluador+de+Entrop%C3%ADa)" alt="Título animado" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=FF69B4&center=true&vCenter=true&width=750&lines=%E2%98%BD+GENERADOR+DE+CONTRASE%C3%91AS+SEGURAS+%E2%98%BE;Sistema+Criptogr%C3%A1fico+y+Evaluador+de+Fortaleza" alt="Título animado" />
 
 ![Python](https://img.shields.io/badge/PYTHON-3.15-ff69b4?style=for-the-badge&logo=python&logoColor=white)
 ![UIDE](https://img.shields.io/badge/UIDE-L%C3%93GICA_DE_PROGRAMACI%C3%93N-c39bd3?style=for-the-badge)

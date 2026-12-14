@@ -2,7 +2,7 @@
 Programa: Generador Seguro de Contraseñas y Evaluador de Entropía
 Materia: Lógica de Programación - UIDE
 Estudiante: Briana Abigail Dueñas Granda
-Versión Final: Aplicación de escritorio (3 capas) con tkinter, secrets y entropía
+Versión Final 1.0: Aplicación de escritorio (3 capas) con tkinter, secrets y entropía
 """
 
 import math

@@ -53,6 +53,9 @@ Requiere **Python 3** con `tkinter`, que viene incluido por defecto en los insta
    ```
    *(En Windows también puede ejecutarse con `py generador_contrasenas_gui.py`).*
 
+## 🎥 Video Explicativo y Demostrativo
+- **Enlace al video (explicación del proyecto, código y demostración funcional):** [Ver video en Google Drive](https://drive.google.com/file/d/1i8bf_29jQ9L6u-Zz8MRGRHQAoy_YRGNi/view?usp=sharing)
+
 ## 📂 Estructura del Repositorio
 ```text
 generador-contrasenas-seguras/
@@ -60,15 +63,14 @@ generador-contrasenas-seguras/
 ├── generador_contrasenas_gui.py                                                             # Código fuente de la aplicación (3 capas)
 ├── cronograma_proyecto_integrador.xlsx                                                      # Cronograma de planificación (semanas 1 a 8)
 ├── Proyecto Integrador Generador seguro de contraseñas.pdf                                  # Informe completo del proyecto integrador
-├── diagramas/
-│   ├── Generador seguro de contraseñas-Diagramas funcionales (casos de uso u otros) .drawio (1).png
-│   ├── Generador seguro de contraseñas-Diagrama de arquitectura .drawio (1).png
-│   ├── flujo_generar_contrasena.drawio                                                      # Diagrama de flujo editable: Generación
-│   ├── flujo_generar_contrasena.png                                                         # Diagrama de flujo: Generación (corregido)
-│   ├── flujo_evaluar_fortaleza.drawio                                                       # Diagrama de flujo editable: Evaluación
-│   └── flujo_evaluar_fortaleza.png                                                          # Diagrama de flujo: Evaluación
-└── video/
-    └── video_demostrativo_y_explicativo.mp4                                                               # Video explicativo y demostrativo
+└── diagramas/
+    ├── Generador seguro de contraseñas-Diagramas funcionales (casos de uso u otros) .drawio (1).png
+    ├── Generador seguro de contraseñas-Diagrama de arquitectura .drawio (1).png
+    ├── flujo_generar_contrasena.drawio                                                      # Diagrama de flujo editable: Generación
+    ├── flujo_generar_contrasena.png                                                         # Diagrama de flujo: Generación (corregido)
+    ├── flujo_evaluar_fortaleza.drawio                                                       # Diagrama de flujo editable: Evaluación
+    └── flujo_evaluar_fortaleza.png                                                          # Diagrama de flujo: Evaluación
+
 ```
 
 ## 📐 Diagramas del Sistema
